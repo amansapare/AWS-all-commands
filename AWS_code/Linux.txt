@@ -21,4 +21,16 @@ nano book.txt
 vim book.txt
 chmod 777 book.txt
 chown aman path destination url
+tar
+ps
+useradd -u "username"
+--help
+ping
+ifconfig
+wget URl
+curl URL
+find "search name" "folder path name"
+grep "search name" book.txt
+
+
 
