@@ -1,0 +1,24 @@
+Below commands are Linux Commands
+
+PWD
+cd 
+mkdir
+ls
+ls -l
+ls -r
+ls -t
+ls -ltr
+cp book.txt path destination url
+mv book.txt path destination url
+rm book.txt
+rm -rf book.txt
+rmdir book.txt
+touch book.txt
+cat book.txt
+more book.txt
+less book.txt
+nano book.txt
+vim book.txt
+chmod 777 book.txt
+chown aman path destination url
+

@@ -1,0 +1,21 @@
+git bash command
+
+git init
+git add .
+git add book.txt
+git status
+gt commit -m "comment"
+git branch -m master main
+git pull URl Repository --allow-unrelated-histories
+git push --set-upstram URL Repository main
+git config --global user.name "amansapare"
+git config --global user.email "amansapre31@gamil.com"
+git log --online
+git show book.txt
+git commit -a "comment"
+git checkout book.txt
+git reset --mixed head~1
+git reset --soft head~1
+git reset --hard head~1
+git revert "enter commit id"
+
